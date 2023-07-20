@@ -11,7 +11,8 @@ Once you are happy with your exercise, **push your changes to the master branch 
 
 Once the exercise is updated, include it into this super repository:
 
-1. Changing into the exercise subdirectory (e.g., `cd 02_intro_dl`).
+1. If you haven't initialized the submodule before, run `git submodule update --init <exercise-dir>`
+2. Changing into the exercise subdirectory (e.g., `cd 02_intro_dl`).
 2. Check out the version of the exercise you want (e.g., `git checkout main; git pull`). This should be the version you pushed earlier.
 3. Return to the super repository (`cd ..`).
 4. Update the pointer to the exercise (e.g., `git add 02_intro_dl; git commit -m 'Update exercise 2'`)
